@@ -28,4 +28,7 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: Google-adstxt
+Disallow:
+
 Sitemap: https://devbydima.github.io/sitemap.xml
