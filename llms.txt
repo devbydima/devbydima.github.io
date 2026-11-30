@@ -8,14 +8,15 @@ Note: the full name is "Whoa, What Changed? by devbydima" and the Google Play pa
 
 - [Game page](https://devbydima.github.io/whatchanged/): features, tips, screenshots, FAQ and trailer
 - [Play one room in your browser](https://devbydima.github.io/whatchanged/#play): a free demo room on the game page, no sign-up and nothing to install
-- Google Play and the App Store: coming soon
+- [App Store (iOS)](https://apps.apple.com/us/app/whoa-what-changed/id6838672504): download for iPhone and iPad
+- Google Play: coming soon
 - [Trailer](https://www.youtube.com/watch?v=KbuVq59s0Uo): short trailer on YouTube
 - [Privacy policy](https://devbydima.github.io/whatchanged/privacy-policy/): what the app does and does not collect
 - [Support](https://devbydima.github.io/support/): contact and help (restore purchases, progress, privacy options)
 
 ## About the game
 
-- Platform: Android and iOS, both coming soon. Free to play, works offline, no account needed. One optional purchase removes full-screen ads.
+- Platform: iOS (available on the App Store) and Android (coming soon on Google Play). Free to play, works offline, no account needed. One optional purchase removes full-screen ads.
 - A round takes 10 to 20 seconds: memorize a scene, blink, then tap what changed. Sometimes nothing changed, and boss rounds have two changes.
 - Five unique themes: Kitchen, Living room, Bedroom, School and Garden.
 - Single-player game: levels, daily challenge, daily goals, Sprint (three quick rounds against the clock), endless mode, hardcore and challenge levels. Switcheroo is an optional extra mode for two players on one phone.
